@@ -1,5 +1,15 @@
 # @tanstack/start-client-core
 
+## 1.170.41
+
+### Patch Changes
+
+- [#9120](https://github.com/TanStack/router/pull/9120) [`0040662`](https://github.com/TanStack/router/commit/00406620b20b0cbce778da6bedda6bf2421d6bb3) - Update `seroval` to `^1.8.3` and `seroval-plugins` to `^1.8.0`.
+
+- Updated dependencies [[`0040662`](https://github.com/TanStack/router/commit/00406620b20b0cbce778da6bedda6bf2421d6bb3), [`1d19681`](https://github.com/TanStack/router/commit/1d19681b89bbbcfcf21d58e32051f9e0ee523faa), [`cf64f1f`](https://github.com/TanStack/router/commit/cf64f1f379040f538526fc582363ac52db935076)]:
+  - @tanstack/router-core@1.172.1
+  - @tanstack/start-storage-context@1.167.43
+
 ## 1.170.40
 
 ### Patch Changes

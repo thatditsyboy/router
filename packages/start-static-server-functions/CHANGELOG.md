@@ -1,5 +1,16 @@
 # @tanstack/start-static-server-functions
 
+## 1.167.46
+
+### Patch Changes
+
+- [#9120](https://github.com/TanStack/router/pull/9120) [`0040662`](https://github.com/TanStack/router/commit/00406620b20b0cbce778da6bedda6bf2421d6bb3) - Update `seroval` to `^1.8.3` and `seroval-plugins` to `^1.8.0`.
+
+- Updated dependencies [[`0040662`](https://github.com/TanStack/router/commit/00406620b20b0cbce778da6bedda6bf2421d6bb3)]:
+  - @tanstack/start-client-core@1.170.41
+  - @tanstack/react-start@1.170.2
+  - @tanstack/solid-start@1.170.2
+
 ## 1.167.45
 
 ### Patch Changes
