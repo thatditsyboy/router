@@ -32,11 +32,11 @@ const SCENARIOS = [
     case: 'full',
   },
   {
-    id: 'react-router.activity',
-    dir: 'react-router-activity',
+    id: 'react-router.view-cache',
+    dir: 'react-router-view-cache',
     framework: 'react',
     packageName: '@tanstack/react-router',
-    case: 'activity',
+    case: 'view-cache',
   },
   {
     id: 'solid-router.minimal',
